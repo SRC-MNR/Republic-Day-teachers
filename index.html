@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="kn">
+<head>
+<meta charset="UTF-8">
+<title>ಗಣರಾಜ್ಯೋತ್ಸವ ಭಾಷಣಗಳು</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+Tamma+2:wght@500;600;700;800&family=Noto+Sans+Kannada:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --ink:#1a2e29;
+    --sub:#4a635d;
+    --accent:#0d3b36;
+    --accent2:#c9a227;
+    --paper:#fffdf8;
+    --border:#0d3b36;
+  }
+  *{box-sizing:border-box;}
+  body{
+    margin:0;
+    padding:30px 16px;
+    background:#eef2f0;
+    font-family:'Noto Sans Kannada','Baloo Tamma 2',sans-serif;
+    color:var(--ink);
+  }
+  .toolbar{
+    max-width:900px;
+    margin:0 auto 24px auto;
+    display:flex;
+    justify-content:center;
+  }
+  .print-btn{
+    background:var(--accent);
+    color:#fff;
+    border:none;
+    padding:12px 26px;
+    border-radius:10px;
+    font-family:inherit;
+    font-weight:700;
+    font-size:16px;
+    cursor:pointer;
+    box-shadow:0 6px 14px rgba(13,59,54,0.25);
+    display:flex;
+    align-items:center;
+    gap:8px;
+    transition:transform .2s ease;
+  }
+  .print-btn:hover{transform:translateY(-2px);}
+
+  .page-title{
+    max-width:900px;
+    margin:0 auto 30px auto;
+    text-align:center;
+  }
+  .page-title h1{
+    font-family:'Baloo Tamma 2',sans-serif;
+    font-size:34px;
+    font-weight:800;
+    color:var(--accent);
+    margin:0 0 6px 0;
+  }
+  .page-title p{
+    font-size:15px;
+    color:var(--sub);
+    margin:0;
+    letter-spacing:.5px;
+    text-transform:uppercase;
+    font-weight:600;
+  }
+
+  .speech-card{
+    max-width:900px;
+    margin:0 auto 40px auto;
+    background:var(--paper);
+    border:3px solid var(--border);
+    border-radius:22px;
+    padding:40px 44px;
+    position:relative;
+    box-shadow:0 12px 30px rgba(13,59,54,0.12);
+    page-break-inside:avoid;
+    page-break-after:always;
+  }
+  .speech-card::before{
+    content:"";
+    position:absolute;
+    inset:10px;
+    border:1px solid var(--accent2);
+    border-radius:14px;
+    pointer-events:none;
+  }
+  .speech-number{
+    position:absolute;
+    top:-22px;
+    left:36px;
+    background:var(--accent2);
+    color:var(--accent);
+    font-weight:800;
+    font-size:15px;
+    padding:6px 18px;
+    border-radius:20px;
+    border:2px solid var(--accent);
+    box-shadow:0 4px 10px rgba(0,0,0,0.15);
+  }
+  .speech-title{
+    font-family:'Baloo Tamma 2',sans-serif;
+    font-size:26px;
+    font-weight:700;
+    color:var(--accent);
+    text-align:center;
+    margin:10px 0 22px 0;
+    padding-bottom:16px;
+    border-bottom:2px dashed var(--accent2);
+  }
+  .speech-body p{
+    font-size:18px;
+    line-height:1.95;
+    color:var(--ink);
+    margin:0 0 18px 0;
+    text-align:justify;
+  }
+  .speech-body p:first-child{
+    font-weight:600;
+    color:var(--accent);
+  }
+  .speech-close{
+    text-align:center;
+    font-family:'Baloo Tamma 2',sans-serif;
+    font-weight:800;
+    font-size:20px;
+    color:var(--accent);
+    margin-top:24px;
+    padding-top:16px;
+    border-top:2px dashed var(--accent2);
+  }
+  .footer-note{
+    max-width:900px;
+    margin:0 auto;
+    text-align:center;
+    color:var(--sub);
+    font-size:13px;
+    padding-bottom:20px;
+  }
+
+  @media print{
+    body{background:#fff;padding:0;}
+    .toolbar{display:none;}
+    .page-title{margin-top:20px;}
+    .speech-card{
+      box-shadow:none;
+      margin:0 auto 0 auto;
+      border-width:2.5px;
+    }
+    .footer-note{display:none;}
+  }
+  @page{
+    size:A4;
+    margin:14mm;
+  }
+</style>
+</head>
+<body>
+
+  <div class="toolbar">
+    <button class="print-btn" onclick="window.print()">🖨️ ಪ್ರಿಂಟ್ ತೆಗೆದುಕೊಳ್ಳಿ</button>
+  </div>
+
+  <div class="page-title">
+    <h1>🇮🇳 ಗಣರಾಜ್ಯೋತ್ಸವ ಭಾಷಣಗಳು</h1>
+    <p>ಶಿಕ್ಷಕರಿಗಾಗಿ ವಿಶೇಷ ಸಂಗ್ರಹ</p>
+  </div>
+
+  <div class="speech-card">
+    <div class="speech-number">ಭಾಷಣ 1</div>
+    <div class="speech-title">ಪ್ರಜಾಪ್ರಭುತ್ವದ ಮಹತ್ವ ಮತ್ತು ಶಿಕ್ಷಕರ ಜವಾಬ್ದಾರಿ</div>
+    <div class="speech-body">
+      <p>ಗೌರವಾನ್ವಿತ ಮುಖ್ಯೋಪಾಧ್ಯಾಯರೇ, ನನ್ನ ಸಹೋದ್ಯೋಗಿ ಮಿತ್ರರೇ ಮತ್ತು ನನ್ನ ಪ್ರೀತಿಯ ವಿದ್ಯಾರ್ಥಿ ವಿದ್ಯಾರ್ಥಿನಿಯರೇ, ಎಲ್ಲರಿಗೂ 77ನೇ ಗಣರಾಜ್ಯೋತ್ಸವದ ಹಾರ್ದಿಕ ಶುಭಾಶಯಗಳು.</p>
+      <p>ಇವತ್ತು ನಾವು ಕೇವಲ ಒಂದು ಆಚರಣೆಯ ದಿನವಾಗಿ ಇದನ್ನು ಸೇರಿಲ್ಲ; ಬದಲಿಗೆ, ನಮ್ಮ ದೇಶದ ಭವಿಷ್ಯವನ್ನು ರೂಪಿಸಿದ ಮಹಾನ್ ಸಂವಿಧಾನ ಅಸ್ತಿತ್ವಕ್ಕೆ ಬಂದ ಪವಿತ್ರ ದಿನವನ್ನು ಸ್ಮರಿಸಲು ಸೇರಿದ್ದೇವೆ. 1950ರ ಜನವರಿ 26 ರಂದು ನಮ್ಮ ದೇಶದಲ್ಲಿ ಸಂವಿಧಾನ ಜಾರಿಗೆ ಬಂದಿತು. ಡಾ. ಬಿ.ಆರ್. ಅಂಬೇಡ್ಕರ್ ಅವರ ನೇತೃತ್ವದಲ್ಲಿ ರಚನೆಯಾದ ಈ ಸಂವಿಧಾನವು ನಮಗೆ ಸಮಾನತೆ, ಸ್ವಾತಂತ್ರ್ಯ ಮತ್ತು ಭ್ರಾತೃತ್ವದ ಮೌಲ್ಯಗಳನ್ನು ನೀಡಿದೆ.</p>
+      <p>ಒಬ್ಬ ಶಿಕ್ಷಕರಾಗಿ ನಾನು ಇಂದು ಯೋಚಿಸುವುದು ಏನೆಂದರೆ, ನಮ್ಮ ಸಂವಿಧಾನ ಕಲ್ಪಿಸಿಕೊಂಡಿರುವ ಆದರ್ಶ ಸಮಾಜವನ್ನು ನಿರ್ಮಿಸುವಲ್ಲಿ ನಮ್ಮ ಪಾತ್ರವೇನು? ಸಂವಿಧಾನವು ನಮಗೆ ಮೂಲಭೂತ ಹಕ್ಕುಗಳನ್ನು ನೀಡಿದಂತೆ, ಮೂಲಭೂತ ಕರ್ತವ್ಯಗಳನ್ನೂ ನೀಡಿದೆ. ವಿದ್ಯಾರ್ಥಿಗಳಿಗೆ ಕೇವಲ ಅಕ್ಷರ ಜ್ಞಾನವನ್ನು ನೀಡುವುದು ಮಾತ್ರ ನಮ್ಮ ಕೆಲಸವಲ್ಲ; ಅವರಲ್ಲಿ ದೇಶಪ್ರೇಮ, ಪರಸ್ಪರ ಗೌರವ, ಸಂವಿಧಾನದ ಮೌಲ್ಯಗಳು ಮತ್ತು ಉತ್ತಮ ಪ್ರಜೆಯಾಗುವ ಗುಣಗಳನ್ನು ಬೆಳೆಸುವುದು ನಮ್ಮ ಮುಖ್ಯ ಜವಾಬ್ದಾರಿಯಾಗಿದೆ.</p>
+      <p>ಇಂದಿನ ಮಕ್ಕಳೆ ನಾಳಿನ ಪ್ರಜೆಗಳು. ನಾವು ಅವರಿಗೆ ಯಾವ ರೀತಿಯ ಸಂಸ್ಕಾರವನ್ನು ನೀಡುತ್ತೇವೆಯೋ, ಅದೇ ನಮ್ಮ ದೇಶದ ಮುಂದಿನ ಮುಖವನ್ನು ನಿರ್ಧರಿಸುತ್ತದೆ. ಹಾಗಾಗಿ, ನಾವೆಲ್ಲರೂ ನಮ್ಮ ಸಂವಿಧಾನದ ಆಶಯಗಳನ್ನು ಎತ್ತಿಹಿಡಿಯೋಣ ಮತ್ತು ಜವಾಬ್ದಾರಿಯುತ ಪ್ರಜೆಗಳನ್ನು ದೇಶಕ್ಕೆ ಸಮರ್ಪಿಸೋಣ ಎಂದು ಪ್ರತಿಜ್ಞೆ ಮಾಡೋಣ.</p>
+    </div>
+    <div class="speech-close">ಜೈ ಹಿಂದ್, ಜೈ ಭಾರತ!</div>
+  </div>
+
+  <div class="speech-card">
+    <div class="speech-number">ಭಾಷಣ 2</div>
+    <div class="speech-title">ಸ್ವಾತಂತ್ರ್ಯದಿಂದ ಗಣರಾಜ್ಯದವರೆಗಿನ ಪಯಣ</div>
+    <div class="speech-body">
+      <p>ವೇದಿಕೆಯಲ್ಲಿರುವ ಗಣ್ಯರೆ, ಗುರು ಹಿರಿಯರೇ ಮತ್ತು ನನ್ನ ಮುದ್ದು ವಿದ್ಯಾರ್ಥಿಗಳೇ, ನಿಮ್ಮೆಲ್ಲರಿಗೂ ಗಣರಾಜ್ಯೋತ್ಸವದ ಶುಭಾಶಯಗಳು.</p>
+      <p>ಆಗಸ್ಟ್ 15, 1947 ರಂದು ನಮಗೆ ಬ್ರಿಟಿಷರ ಆಳ್ವಿಕೆಯಿಂದ ಸ್ವಾತಂತ್ರ್ಯ ಸಿಕ್ಕಿತು. ಆದರೆ, ನಮ್ಮದೇ ಆದ ಕಾನೂನುಗಳು, ನಿಯಮಗಳು ಮತ್ತು ಆಡಳಿತ ವ್ಯವಸ್ಥೆ ರೂಪುಗೊಂಡು, ದೇಶವು ನಿಜವಾದ ಅರ್ಥದಲ್ಲಿ ಸಾರ್ವಭೌಮ ಗಣರಾಜ್ಯವಾದದ್ದು ಜನವರಿ 26, 1950 ರಂದು. ಸ್ವಾತಂತ್ರ್ಯ ಸಿಕ್ಕಾಗ ನಮ್ಮ ಮುಂದೆ ದೊಡ್ಡ ಸವಾಲಿತ್ತು - ನಾನಾ ಜಾತಿ, ಧರ್ಮ, ಭಾಷೆ ಮತ್ತು ಸಂಸ್ಕೃತಿಗಳನ್ನು ಹೊಂದಿರುವ ಈ ವಿಶಾಲ ಭಾರತವನ್ನು ಒಂದೇ ಸೂರಿನಡಿ ಮುನ್ನಡೆಸುವುದು ಹೇಗೆ?</p>
+      <p>ಈ ಸವಾಲಿಗೆ ಪರಿಹಾರವಾಗಿ ಸಿಕ್ಕಿದ್ದೇ ನಮ್ಮ ಭಾರತೀಯ ಸಂವಿಧಾನ. ಜಗತ್ತಿನಲ್ಲೇ ಅತ್ಯಂತ ದೀರ್ಘವಾದ ಲಿಖಿತ ಸಂವಿಧಾನವನ್ನು ನಮ್ಮ ಮಹಾನ್ ನಾಯಕರು ನಮಗೆ ನೀಡಿದ್ದಾರೆ. ಸಂವಿಧಾನವು ದೇಶದ ಪ್ರತಿಯೊಬ್ಬ ನಾಗರಿಕನಿಗೂ ಧರ್ಮ, ಜಾತಿ, ಲಿಂಗ ಭೇದವಿಲ್ಲದೆ ಸಮಾನ ಅವಕಾಶಗಳನ್ನು ಕಲ್ಪಿಸಿದೆ.</p>
+      <p>ಶಿಕ್ಷಕರಾದ ನಮಗೆ ಇದು ಹೆಮ್ಮೆಯ ವಿಷಯ. ನಮ್ಮ ದೇಶದ ಇತಿಹಾಸ, ಸ್ವಾತಂತ್ರ್ಯ ಹೋರಾಟಗಾರರ ತ್ಯಾಗ ಮತ್ತು ಸಂವಿಧಾನ ರಚನಾಕಾರರ ಪರಿಶ್ರಮವನ್ನು ನಮ್ಮ ವಿದ್ಯಾರ್ಥಿಗಳಿಗೆ ತಿಳಿಸಿಕೊಡುವುದು ನಮ್ಮ ಆದ್ಯ ಕರ್ತವ್ಯ. ಈ ದಿನದಂದು, ನಾವು ನಮ್ಮ ಸಂವಿಧಾನದ ಮಹತ್ವವನ್ನು ಅರ್ಥಮಾಡಿಕೊಂಡು, ದೇಶದ ಏಕತೆ ಮತ್ತು ಸಮಗ್ರತೆಯನ್ನು ಕಾಪಾಡಲು ಶಪಥ ಮಾಡೋಣ.</p>
+    </div>
+    <div class="speech-close">ಧನ್ಯವಾದಗಳು</div>
+  </div>
+
+  <div class="speech-card">
+    <div class="speech-number">ಭಾಷಣ 3</div>
+    <div class="speech-title">ಸಂವಿಧಾನ ಶಿಲ್ಪಿ ಡಾ. ಬಿ.ಆರ್. ಅಂಬೇಡ್ಕರ್ ಮತ್ತು ನಮ್ಮ ಕರ್ತವ್ಯ</div>
+    <div class="speech-body">
+      <p>ಗೌರವಾನ್ವಿತ ಅತಿಥಿಗಳೇ, ನನ್ನೆಲ್ಲಾ ಸಹೋದರ ಸಹೋದರಿಯರೇ ಮತ್ತು ಪ್ರೀತಿಯ ಮಕ್ಕಳೇ, ಭಾರತೀಯರಾದ ನಮಗೆಲ್ಲರಿಗೂ ಹೆಮ್ಮೆಯ ದಿನವಾದ ಗಣರಾಜ್ಯೋತ್ಸವದ ಹಾರ್ದಿಕ ಶುಭಾಶಯಗಳು.</p>
+      <p>ಇಂದು ನಾವು ಈ ರಾಷ್ಟ್ರೀಯ ಹಬ್ಬವನ್ನು ಆಚರಿಸಿಕೊಳ್ಳುತ್ತಿರುವಾಗ, ನಮ್ಮ ನೆನಪಿಗೆ ಬರುವ ಪ್ರಮುಖ ಹೆಸರು ಡಾ. ಬಾಬಾಸಾಹೇಬ್ ಅಂಬೇಡ್ಕರ್. ಸಂವಿಧಾನ ರಚನಾ ಸಮಿತಿಯ ಅಧ್ಯಕ್ಷರಾಗಿ ಅವರು ಮಾಡಿದ ಕಠಿಣ ಪರಿಶ್ರಮ ಮತ್ತು ದೂರದೃಷ್ಟಿಯ ಚಿಂತನೆಗಳು ಇಂದು ನಮ್ಮ ದೇಶವನ್ನು ವಿಶ್ವದ ಅತಿ ದೊಡ್ಡ ಪ್ರಜಾಪ್ರಭುತ್ವ ರಾಷ್ಟ್ರವನ್ನಾಗಿ ಮುನ್ನಡೆಸುತ್ತಿವೆ.</p>
+      <p>ಸಂವಿಧಾನವು ಕೇವಲ ಕಾಗದದ ಪುಸ್ತಕವಲ್ಲ; ಅದು ನಮ್ಮ ಬದುಕಿನ ದಾರಿದೀಪ. ಪ್ರತಿಯೊಬ್ಬ ನಾಗರಿಕನ ಹಕ್ಕುಗಳನ್ನು ಸಂರಕ್ಷಿಸುವ ಜೊತೆಗೆ, ದೇಶದ ಅಭಿವೃದ್ಧಿಗೆ ಬೇಕಾದ ಮಾರ್ಗದರ್ಶನವನ್ನು ಅದು ನೀಡಿದೆ. ಶಿಕ್ಷಕರಾದ ನಾವು ಶಾಲಾ ತರಗತಿಗಳಲ್ಲಿ ಮಕ್ಕಳಿಗೆ ಸಂವಿಧಾನದ ಮೂಲಭೂತ ಕರ್ತವ್ಯಗಳ ಬಗ್ಗೆ ಅರಿವು ಮೂಡಿಸಬೇಕು. ದೇಶದ ಕಾನೂನುಗಳನ್ನು ಗೌರವಿಸುವುದು, ಸಾರ್ವಜನಿಕ ಆಸ್ತಿಯನ್ನು ರಕ್ಷಿಸುವುದು ಮತ್ತು ಪರಿಸರವನ್ನು ಉಳಿಸುವುದು ನಮ್ಮೆಲ್ಲರ ಕರ್ತವ್ಯ.</p>
+      <p>ಮಕ್ಕಳೇ, ನೀವು ಕೇವಲ ಪರೀಕ್ಷೆಯಲ್ಲಿ ಅಂಕಗಳಿಸುವುದು ಮಾತ್ರವಲ್ಲ, ದೇಶದ ಉತ್ತಮ ಪ್ರಜೆಗಳಾಗಿ ಬೆಳೆಯಬೇಕು. ಬಾಬಾಸಾಹೇಬ್ ಅವರ "ಶಿಕ್ಷಣವೇ ಮೊದಲ ಆಯುಧ" ಎಂಬ ನುಡಿಯಂತೆ, ಜ್ಞಾನವನ್ನು ಸಂಪಾದಿಸಿ ದೇಶದ ಅಭಿವೃದ್ಧಿಗೆ ಶ್ರಮಿಸಿ.</p>
+    </div>
+    <div class="speech-close">ಜೈ ಹಿಂದ್!</div>
+  </div>
+
+  <div class="speech-card">
+    <div class="speech-number">ಭಾಷಣ 4</div>
+    <div class="speech-title">ಯುವ ಜನತೆ ಮತ್ತು ಪ್ರಜಾಪ್ರಭುತ್ವದ ಭವಿಷ್ಯ</div>
+    <div class="speech-body">
+      <p>ಸಭೆಯಲ್ಲಿರುವ ಎಲ್ಲರಿಗೂ ನಮಸ್ಕಾರ, ಇಂದು ನಾವು 77ನೇ ಗಣರಾಜ್ಯೋತ್ಸವದ ಸಂಭ್ರಮದಲ್ಲಿದ್ದೇವೆ. ಈ ಶುಭ ಸಂದರ್ಭದಲ್ಲಿ ನಿಮ್ಮೊಂದಿಗೆ ಒಂದೆರಡು ಮಾತುಗಳನ್ನು ಹಂಚಿಕೊಳ್ಳಲು ನನಗೆ ಅತ್ಯಂತ ಸಂತೋಷವಾಗುತ್ತಿದೆ.</p>
+      <p>ಇಂದಿನ ಭಾರತವು ಯುವಕರ ದೇಶ. ನಮ್ಮ ದೇಶದ ಜನಸಂಖ್ಯೆಯ ಸಿಂಹಪಾಲು ಯುವ ಜನತೆಯ ಕೈಯಲ್ಲಿದೆ. ಹಾಗಾಗಿ, ಪ್ರಜಾಪ್ರಭುತ್ವದ ಭವಿಷ್ಯ ಸಂಪೂರ್ಣವಾಗಿ ಇಂದಿನ ಯುವಕರ ಮತ್ತು ವಿದ್ಯಾರ್ಥಿಗಳ ಮೇಲಿದೆ. ಗಣರಾಜ್ಯೋತ್ಸವದ ನಿಜವಾದ ಅರ್ಥ ಯುವಜನತೆ ಜವಾಬ್ದಾರಿಯುತವಾಗಿ ವರ್ತಿಸುವುದರಲ್ಲಿದೆ. ಸ್ವಾತಂತ್ರ್ಯವನ್ನು ಅನುಭವಿಸುವ ನಾವು, ಅದರ ಜೊತೆಗೆ ಬರುವ ಕರ್ತವ್ಯಗಳನ್ನೂ ಮರೆಯಬಾರದು.</p>
+      <p>ಶಿಕ್ಷಕರಾಗಿ ನಾವು ವಿದ್ಯಾರ್ಥಿಗಳಲ್ಲಿ ನಾಯಕತ್ವದ ಗುಣಗಳನ್ನು, ಸತ್ಯಸಂಧತೆಯನ್ನು ಮತ್ತು ಸಮಾಜಮುಖಿ ಚಿಂತನೆಗಳನ್ನು ಬೆಳೆಸುತ್ತಿದ್ದೇವೆ. ಇಂದಿನ ವಿದ್ಯಾರ್ಥಿಗಳು ನಾಳಿನ ವಿಜ್ಞಾನಿಗಳು, ರಾಜಕಾರಣಿಗಳು, ಸೈನಿಕರು ಮತ್ತು ಉತ್ತಮ ಶಿಕ್ಷಕರಾಗಲಿದ್ದಾರೆ. ಅವರು ತಮ್ಮ ಕ್ಷೇತ್ರಗಳಲ್ಲಿ ಪ್ರಾಮಾಣಿಕತೆಯಿಂದ ಕೆಲಸ ಮಾಡಿದಾಗ ಮಾತ್ರ ದೇಶವು ಪ್ರಗತಿಯ ಹಾದಿಯಲ್ಲಿ ಸಾಗಲು ಸಾಧ್ಯ.</p>
+      <p>ಬನ್ನಿ, ಈ ಗಣರಾಜ್ಯೋತ್ಸವದ ದಿನದಂದು ನಮ್ಮ ದೇಶವನ್ನು ಜಗತ್ತಿನೆಲ್ಲೆಡೆ ಹೆಮ್ಮೆಪಡುವಂತೆ ಮಾಡಲು ನಾವೆಲ್ಲರೂ ಒಟ್ಟಾಗಿ ಶ್ರಮಿಸೋಣ ಎಂದು ಪ್ರತಿಜ್ಞೆ ಮಾಡೋಣ.</p>
+    </div>
+    <div class="speech-close">ಭಾರತ್ ಮಾತಾ ಕೀ ಜೈ!</div>
+  </div>
+
+  <div class="speech-card" style="page-break-after:auto;">
+    <div class="speech-number">ಭಾಷಣ 5</div>
+    <div class="speech-title">ಏಕತೆ, ವೈವಿಧ್ಯತೆ ಮತ್ತು ನಮ್ಮ ರಾಷ್ಟ್ರೀಯ ಹೆಮ್ಮೆ</div>
+    <div class="speech-body">
+      <p>ಗೌರವಾನ್ವಿತ ಹಿರಿಯರೆ, ನನ್ನ ಸಹೋದ್ಯೋಗಿಗಳೇ ಮತ್ತು ಪ್ರೀತಿಯ ವಿದ್ಯಾರ್ಥಿ ಮಿತ್ರರೇ, ಎಲ್ಲರಿಗೂ ಗಣರಾಜ್ಯೋತ್ಸವದ ಶುಭಾಶಯಗಳು.</p>
+      <p>"ಅನೇಕತೆಯಲ್ಲಿ ಏಕತೆ" ಇದು ನಮ್ಮ ಭಾರತ ದೇಶದ ವಿಶೇಷತೆ. ನಾವೆಲ್ಲರೂ ಬೇರೆ ಬೇರೆ ಭಾಷೆಗಳನ್ನು ಆಡಬಹುದು, ಬೇರೆ ಬೇರೆ ಸಂಸ್ಕೃತಿಗಳನ್ನು ಹೊಂದಿರಬಹುದು, ಆದರೆ ನಮ್ಮೆಲ್ಲರ ರಕ್ತದಲ್ಲೂ ಇರುವುದು ಒಂದೇ ಒಂದು ಭಾವನೆ - ಅದುವೇ 'ಭಾರತೀಯತೆ'. ಜನವರಿ 26 ರಂದು ಜಾರಿಗೆ ಬಂದ ಸಂವಿಧಾನವು ಈ ಎಲ್ಲ ವೈವಿಧ್ಯತೆಗಳನ್ನು ಒಟ್ಟಾಗಿ ಬಂಧಿಸಿ, ದೇಶಕ್ಕೆ ಬಲವಾದ ಬುನಾದಿಯನ್ನು ಒದಗಿಸಿದೆ.</p>
+      <p>ಶಿಕ್ಷಕರಾಗಿ ನಾವು ನಮ್ಮ ಶಾಲೆಯಲ್ಲಿ ವಿವಿಧ ಧರ್ಮ, ಜಾತಿ ಮತ್ತು ಹಿನ್ನೆಲೆಯಿಂದ ಬರುವ ಮಕ್ಕಳನ್ನು ಒಂದೇ ತಾಯಿಯ ಮಕ್ಕಳಂತೆ ನೋಡುತ್ತೇವೆ. ಮಕ್ಕಳ ಮನಸ್ಸಿನಲ್ಲಿ ಜಾತಿ-ಮತಗಳ ಬೇಧ-ಭಾವವಿಲ್ಲದೆ, ಮಾನವೀಯತೆಯೇ ದೊಡ್ಡದು ಎಂಬ ಪಾಠವನ್ನು ನಾವು ಕಲಿಸುತ್ತೇವೆ. ಈ ಸಮಾನತೆಯ ಭಾವನೆಯೇ ನಿಜವಾದ ಗಣರಾಜ್ಯದ ಗೆಲುವು.</p>
+      <p>ಈ ಸುಂದರ ಸಂದರ್ಭದಲ್ಲಿ, ನಮ್ಮ ದೇಶದ ಸಂವಿಧಾನವನ್ನು ರಕ್ಷಿಸುವುದು, ಶಾಂತಿ ಮತ್ತು ಸೌಹಾರ್ದತೆಯನ್ನು ಕಾಪಾಡುವುದು ನಮ್ಮೆಲ್ಲರ ಆದ್ಯ ಕರ್ತವ್ಯ ಎಂದು ಸಂಕಲ್ಪ ಮಾಡೋಣ.</p>
+    </div>
+    <div class="speech-close">ಜೈ ಹಿಂದ್, ಜೈ ಕರ್ನಾಟಕ, ಜೈ ಭಾರತ!</div>
+  </div>
+
+  <div class="footer-note">ಪ್ರತಿ ಭಾಷಣವೂ ಪ್ರಿಂಟ್ ಮಾಡಿದಾಗ ಪ್ರತ್ಯೇಕ ಪುಟದಲ್ಲಿ ಮೂಡುತ್ತದೆ</div>
+
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<head>
+    <meta charset="UTF-8">
+    <!-- ಇದು ಮೊಬೈಲ್‌ನಲ್ಲಿಯೂ ಡೆಸ್ಕ್‌ಟಾಪ್ ವ್ಯೂ ಬರುವುದನ್ನು ಖಚಿತಪಡಿಸುತ್ತದೆ -->
+    <meta name="viewport" content="width=1200, initial-scale=1.0">
+    <title>ನಿಮ್ಮ ಪೇಜ್ ಶೀರ್ಷಿಕೆ</title>
+</head>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<style>
+@media print{
+  .no-print{
+    display:none !important;
+  }
+}
+</style>
+
+<div class="no-print" style="text-align:center;margin:15px 0;">
+  <a href="https://bilingualmediumschools.blogspot.com/2026/04/home-page.html"
+     target="_blank"
+     style="display:inline-block;
+            background:#1565c0;
+            color:#fff;
+            text-decoration:none;
+            padding:10px 18px;
+            border-radius:8px;
+            font-weight:bold;
+            font-size:16px;">
+<br> ರಚನೆ: ಮನೋಹರ್ ಆರ್‌ ಕೆ.ಜಿ.ಎಫ್<br>
+    🌐 School Resource Centre – Click Here to Visit
+  </a>
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
